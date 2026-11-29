@@ -139,7 +139,7 @@ dsh plugin --profile desktop remove dsh-quote-plugin
 
 1. 插件页 → 该插件 → **重试**（不改状态，只重新加载产物）；
 2. 重启 DSH（`release` 变了时，页面要刷新才能拿新产物）；
-3. 仍然失败，就是 bundle 需要跟着改——源码在 `default-workspace\quote-plugin`，改完刷新即可，不用重装。
+3. 仍然失败，就是 bundle 需要跟着改——源码在本仓库 [daisydeng17-hash/dsh-quote-plugin](https://github.com/daisydeng17-hash/dsh-quote-plugin)（或你的本地克隆），改完重新安装或刷新即可。
 
 要一次性恢复 profile 里所有插件的依赖：
 
@@ -153,4 +153,7 @@ dsh plugin --profile desktop install
 dsh --profile desktop --dump-config | Select-String dsh-quote-plugin
 ```
 
-本插件是 `link:` 软链，重装不会动源码；反过来说，**别删或移动这个目录**。
+本插件有两种安装方式，它们的"源码在哪"不一样：
+
+- **从 GitHub 安装**（`github:daisydeng17-hash/dsh-quote-plugin`）：profile 里是仓库的检出副本，重装只是重新拉代码，不影响仓库；
+- **从本地目录安装**（开发用）：profile 里是 `link:` 软链，指向你给的那个目录——改代码刷新即生效，但**别删或移动那个目录**，否则插件会加载失败。
