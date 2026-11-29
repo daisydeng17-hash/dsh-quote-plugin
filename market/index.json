@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "title": { "en": "daisydeng17-hash plugins", "zh": "daisydeng17-hash 的插件" },
+  "plugins": [
+    {
+      "name": "dsh-quote-plugin",
+      "title": { "en": "Quote annotations", "zh": "划词注释" },
+      "description": {
+        "en": "Annotate passages of a DSH conversation: select text, write a comment, send several annotations with one message, and read them back as a collapsed card.",
+        "zh": "在 DSH 对话里划词写注释：选中片段写评论，多条一起随消息发出，发送后折叠成注释卡。"
+      },
+      "author": "daisydeng17-hash",
+      "homepage": "https://github.com/daisydeng17-hash/dsh-quote-plugin",
+      "repository": { "url": "https://github.com/daisydeng17-hash/dsh-quote-plugin" },
+      "metadata": { "keywords": ["annotation", "quote", "comment", "review", "chat"] },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1795973872,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/daisydeng17-hash/dsh-quote-plugin",
+            "commit": "b427721b4ab8df378e3a13bb2ed69c89e0cfb8ee"
+          },
+          "engines": { "dsh": ">=0.2.1-rc.3" }
+        }
+      ]
+    }
+  ]
+}
