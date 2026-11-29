@@ -70,13 +70,15 @@ dsh plugin --profile desktop add github:daisydeng17-hash/dsh-quote-plugin
 
 装完点 **立即启用**；没反应就刷新页面。想固定版本可写成 `github:daisydeng17-hash/dsh-quote-plugin#<commit>`。
 
-### 从本地目录安装（开发用）
+### 本地开发（可选）
 
-插件页 → **添加插件** → **安装第三方插件** → 填目录绝对路径（例如本机 Clone 下来的位置），或者：
+想改代码调试时，才需要这一节：把仓库克隆下来，直接装克隆目录。
 
 ```powershell
 dsh plugin --profile desktop add "C:\path\to\dsh-quote-plugin"
 ```
+
+这种方式 profile 里是 `link:` 软链，改完刷新页面即生效；代价是**别删或移动那个目录**，否则插件会加载失败。普通用户用上面的 GitHub 方式安装，不涉及软链。
 
 ### 卸载
 
@@ -153,7 +155,4 @@ dsh plugin --profile desktop install
 dsh --profile desktop --dump-config | Select-String dsh-quote-plugin
 ```
 
-本插件有两种安装方式，它们的"源码在哪"不一样：
-
-- **从 GitHub 安装**（`github:daisydeng17-hash/dsh-quote-plugin`）：profile 里是仓库的检出副本，重装只是重新拉代码，不影响仓库；
-- **从本地目录安装**（开发用）：profile 里是 `link:` 软链，指向你给的那个目录——改代码刷新即生效，但**别删或移动那个目录**，否则插件会加载失败。
+GitHub 安装的是仓库的一份副本；只有按上面「本地开发」用 `link:` 装的时候，profile 才指向你的本地目录。
