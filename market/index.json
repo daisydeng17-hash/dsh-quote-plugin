@@ -16,11 +16,11 @@
       "versions": [
         {
           "version": "1.0.1",
-          "publishTimestamp": 1795973872,
+          "publishTimestamp": 1795977725,
           "source": {
             "type": "git",
             "url": "https://github.com/daisydeng17-hash/dsh-quote-plugin",
-            "commit": "b427721b4ab8df378e3a13bb2ed69c89e0cfb8ee"
+            "commit": "42d527badae568530429d41799dd4484061aaccc"
           },
           "engines": { "dsh": ">=0.2.1-rc.3" }
         }
