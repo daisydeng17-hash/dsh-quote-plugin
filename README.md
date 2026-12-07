@@ -2,6 +2,8 @@
 
 在 DSH 对话里**划词注释**：选中一段文字 → 写一条评论 → 变成带编号的注释；多条注释一起随消息发出，发送后消息里折叠成「N 条注释」卡片，悬停展开「所选文本 / 用户评论」的对应关系。
 
+> 关键词：划词注释 / 引用回复 / 批注 / 高亮 / 摘录 / 选中片段 / 代码评审 / 对照修改 / 逐条审阅 · quote · citation · annotate · highlight · selection · excerpt · inline comment · code review
+
 ## 交互
 
 | 动作 | 结果 |

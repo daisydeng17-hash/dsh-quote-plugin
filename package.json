@@ -18,10 +18,20 @@
     "dsh-plugin",
     "deepseek-harness",
     "quote",
+    "citation",
     "annotation",
     "comment",
+    "highlight",
+    "selection",
+    "excerpt",
     "review",
-    "chat"
+    "code-review",
+    "markdown",
+    "chat",
+    "划词",
+    "注释",
+    "引用",
+    "批注"
   ],
   "main": "lib/index.js",
   "exports": {
