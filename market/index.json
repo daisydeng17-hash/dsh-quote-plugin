@@ -15,12 +15,12 @@
       "metadata": { "keywords": ["annotation", "quote", "citation", "comment", "highlight", "selection", "excerpt", "review", "code-review", "markdown", "chat", "划词", "注释", "引用", "批注"] },
       "versions": [
         {
-          "version": "1.0.1",
-          "publishTimestamp": 1795977725,
+          "version": "1.0.2",
+          "publishTimestamp": 1796662330,
           "source": {
             "type": "git",
             "url": "https://github.com/daisydeng17-hash/dsh-quote-plugin",
-            "commit": "42d527badae568530429d41799dd4484061aaccc"
+            "commit": "637053a7ae0fd73f4df0a016cc02a28aa5c62731"
           },
           "engines": { "dsh": ">=0.2.1-rc.3" }
         }
