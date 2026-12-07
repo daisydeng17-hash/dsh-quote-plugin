@@ -6,13 +6,13 @@
       "name": "dsh-quote-plugin",
       "title": { "en": "Quote annotations", "zh": "划词注释" },
       "description": {
-        "en": "Annotate passages of a DSH conversation: select text, write a comment, send several annotations with one message, and read them back as a collapsed card.",
-        "zh": "在 DSH 对话里划词写注释：选中片段写评论，多条一起随消息发出，发送后折叠成注释卡。"
+        "en": "Annotate a DSH conversation: select a passage (a reply, code, a paragraph) and attach a comment. Send several annotations in one message and read them back from a collapsed \"N annotations\" card. Built for precise quoting, citation, highlighting, line-by-line review and code review. No network access; annotations stay in the local browser profile.",
+        "zh": "在 DSH 对话里划词写注释：选中任意片段（回复、代码、文档段落）写评论/批注，多条一起随消息发送，发送后折叠成「N 条注释」卡片并可展开对照。适合精准引用、逐条审阅、对照修改、代码评审与读书笔记。不联网，注释只存在本地浏览器。"
       },
       "author": "daisydeng17-hash",
       "homepage": "https://github.com/daisydeng17-hash/dsh-quote-plugin",
       "repository": { "url": "https://github.com/daisydeng17-hash/dsh-quote-plugin" },
-      "metadata": { "keywords": ["annotation", "quote", "comment", "review", "chat"] },
+      "metadata": { "keywords": ["annotation", "quote", "citation", "comment", "highlight", "selection", "excerpt", "review", "code-review", "markdown", "chat", "划词", "注释", "引用", "批注"] },
       "versions": [
         {
           "version": "1.0.1",
