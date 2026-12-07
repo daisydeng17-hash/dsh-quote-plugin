@@ -1,6 +1,6 @@
 {
   "name": "dsh-quote-plugin",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "对话内划词注释：选中一段就写一条评论，带编号，发送时随消息附上，消息里折叠成注释卡",
   "type": "module",
   "license": "MIT",
